@@ -1,0 +1,14 @@
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\bin\Debug\net10.0\tugaspbomantap.exe
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\bin\Debug\net10.0\tugaspbomantap.deps.json
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\bin\Debug\net10.0\tugaspbomantap.runtimeconfig.json
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\bin\Debug\net10.0\tugaspbomantap.dll
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\bin\Debug\net10.0\tugaspbomantap.pdb
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.dll
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\refint\tugaspbomantap.dll
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.pdb
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\tugaspbomantap.genruntimeconfig.cache
+C:\Users\LENOVO\source\repos\tugaspbomantap\tugaspbomantap\obj\Debug\net10.0\ref\tugaspbomantap.dll
